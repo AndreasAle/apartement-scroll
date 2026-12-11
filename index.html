@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apartement — Hunian Interior</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <button class="logo" data-scene="0">APARTEMENT</button>
+  <nav>
+    <button data-page="proyek">Proyek</button>
+    <button data-page="studio">Studio</button>
+    <button data-page="layanan">Layanan</button>
+    <button data-page="kontak">Kontak</button>
+  </nav>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">
+    <span>Interior<br>Hunian</span><i></i>
+  </button>
+</header>
+
+<div id="menu" class="menu" hidden></div>
+
+<main id="tour">
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div id="captions"></div>
+  <ol id="dots" aria-label="Daftar ruang"></ol>
+  <button id="next" aria-label="Ruang berikutnya"><span>Gulir</span><b></b></button>
+  <div id="loader">Menyiapkan ruang…</div>
+</main>
+
+<div id="page" tabindex="-1">
+  <section id="studio" class="block intro">
+    <p class="kicker">Studio</p>
+    <h2>Ruang yang tenang, dirancang dari cahaya dan material.</h2>
+    <p class="lead">Beton ekspos, kayu terang, dan linen alami dipadukan agar setiap sudut apartemen terasa lapang, hangat, dan mudah dirawat.</p>
+    <div class="steps">
+      <article><span>01</span><h3>Dengar</h3><p>Kebiasaan, jumlah penghuni, dan anggaran kamu jadi titik awal.</p></article>
+      <article><span>02</span><h3>Rancang</h3><p>Denah, material, dan pencahayaan disusun sebagai satu alur.</p></article>
+      <article><span>03</span><h3>Wujudkan</h3><p>Pengerjaan dan penataan perabot sampai unit siap dihuni.</p></article>
+    </div>
+  </section>
+
+  <section id="proyek" class="block">
+    <p class="kicker">Proyek</p>
+    <h2>Satu hunian, tujuh suasana.</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section id="layanan" class="block">
+    <p class="kicker">Layanan</p>
+    <h2>Pilih sejauh mana kami membantu.</h2>
+    <ul class="services">
+      <li><h3>Desain interior</h3><p>Konsep, denah, daftar material, dan gambar kerja.</p></li>
+      <li><h3>Unit siap huni</h3><p>Desain, pengerjaan, hingga perabot terpasang.</p></li>
+      <li><h3>Penyegaran ruang</h3><p>Pembaruan satu ruang: dapur, kamar, atau kamar mandi.</p></li>
+    </ul>
+  </section>
+
+  <section id="kontak" class="block contact">
+    <div>
+      <p class="kicker">Kontak</p>
+      <h2>Ceritakan unit kamu.</h2>
+      <p class="lead">Isi singkat saja. Pesanmu disiapkan di WhatsApp atau email, kamu yang menekan kirim.</p>
+    </div>
+    <form id="form">
+      <label>Nama<input name="nama" required autocomplete="name"></label>
+      <label>Tipe unit
+        <select name="tipe"><option>Studio</option><option>1 kamar</option><option>2 kamar</option><option>3 kamar atau lebih</option></select>
+      </label>
+      <label>Pesan<textarea name="pesan" rows="4" required></textarea></label>
+      <button type="submit">Siapkan pesan</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <span>APARTEMENT</span>
+    <span>Visual ruang adalah ilustrasi yang dibuat dengan AI.</span>
+    <button data-scene="0">Ulangi tur</button>
+  </footer>
+</div>
+
+<script src="klip/manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

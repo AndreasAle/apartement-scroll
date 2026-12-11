@@ -1,0 +1,7 @@
+.DS_Store
+assets/photos.js
+build-photos.py
+klip/frames/
+klip/*.mp4
+klip/*.mov
+klip/*.m4v
